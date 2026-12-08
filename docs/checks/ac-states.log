@@ -1,0 +1,7 @@
+AC=AC3 | 状态项=审核状态 draft | 期望值=徽标「草稿」且显示转写稿过期警示 | 实测值=data-status=draft；徽标=草稿；嘉宾=待嘉宾确认；过期警示=显示；驳回意见=未显示 | 证据文件=docs/screenshots/01-draft-stale.png
+AC=AC3 | 状态项=审核状态 in_review | 期望值=徽标「审核中」且不显示转写稿过期警示 | 实测值=data-status=in_review；徽标=审核中；嘉宾=嘉宾已确认；过期警示=未显示；驳回意见=未显示 | 证据文件=docs/screenshots/02-in-review.png
+AC=AC3 | 状态项=审核状态 approved | 期望值=徽标「已通过」且不显示转写稿过期警示 | 实测值=data-status=approved；徽标=已通过；嘉宾=嘉宾已确认；过期警示=未显示；驳回意见=未显示 | 证据文件=docs/screenshots/03-approved.png
+AC=AC3 | 状态项=审核状态 rejected | 期望值=徽标「已驳回」且不显示转写稿过期警示 | 实测值=data-status=rejected；徽标=已驳回；嘉宾=嘉宾有修改意见；过期警示=未显示；驳回意见=显示 | 证据文件=docs/screenshots/04-rejected.png
+AC=AC1 | 状态项=第二章起始时间填为第一章的 00:00 | 期望值=即时报错且该行标记为无效 | 实测值=错误文案「起始时间需大于上一章（00:00）」；row data-invalid=true | 证据文件=docs/screenshots/06-chapter-time-non-increasing.png
+AC=AC2 | 状态项=节目简介输入 301 字 | 期望值=计数标红(over)且保存不可用 | 实测值=计数「301 / 300」；data-state=over；保存按钮=div；class 含 t-is-disabled=true；点击后版本 3 → 3 | 证据文件=docs/screenshots/05-intro-over-300.png
+AC=AC4 | 状态项=页面全部按钮文案 | 期望值=0 处对外发布/发送类入口 | 实测值=按钮 30 个，命中 0 处 | 证据文件=docs/screenshots/07-no-publish-buttons.png

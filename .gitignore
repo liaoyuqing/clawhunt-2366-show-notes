@@ -2,6 +2,7 @@ node_modules/
 dist/
 coverage/
 *.log
+!docs/checks/*.log
 .DS_Store
 .vscode/
 .idea/
